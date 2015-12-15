@@ -1,6 +1,6 @@
 ## Command line options ##
 
-fabricate is intended to be used in a build script, for example, `build.py`. But you can also run `fabricate.py` directly as a script with a command to run given on the command line. See examples of both methods on the [project home page](http://code.google.com/p/fabricate/).
+fabricate is intended to be used in a build script, for example, `build.py`. But you can also run `fabricate.py` directly as a script with a command to run given on the command line. See examples of both methods on the [project home page](Home).
 
 With either method, you can use certain command line options to override the default setup, or the `setup()` given in your build script. These are `-t`, `-d`, `-c` and `-q`, as follows:
 
