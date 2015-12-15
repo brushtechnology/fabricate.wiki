@@ -14,7 +14,7 @@ There are two parts to telling fabricate to run commands in parallel,
   1. Telling it that it is safe to build in parallel
   1. Telling it which commands to run in parallel
 
-Skip [straight to examples](http://code.google.com/p/fabricate/wiki/ParallelBuilding#Examples).
+Skip [straight to examples](#examples).
 
 # Parallel Usage #
 
