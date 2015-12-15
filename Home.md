@@ -10,7 +10,7 @@
   * It uses MD5 (not timestamps) to check inputs and outputs.
   * You can learn it all in about 10 minutes.
   * You can still read your build scripts 3 months later.
-  * Now supports [parallel building](ParallelBuilding.md)
+  * Now supports [parallel building](ParallelBuilding)
 
 ## Show me an example! ##
 
@@ -37,7 +37,7 @@ def clean():
 main()
 ```
 
-This isn't the simplest build script you can make with fabricate (see [other examples](Examples.md)), but it's surprisingly close to some of the more complex scripts we use in real life. Things to note:
+This isn't the simplest build script you can make with fabricate (see [other examples](Examples)), but it's surprisingly close to some of the more complex scripts we use in real life. Things to note:
 
   * It's an **ordinary Python file.** Use the clarity and power of Python.
   * **No implicit stuff** like CCFLAGS.
@@ -57,7 +57,7 @@ The best way to get started is to take one of the examples linked above and modi
 
 ## Using fabricate as a script, a la memoize ##
 
-You can also use fabricate.py as a script and enter commands directly on the command line (see [command line options](CommandLineOptions.md)). In the following, each `gcc` command will only be run if its dependencies have changed:
+You can also use fabricate.py as a script and enter commands directly on the command line (see [command line options](CommandLineOptions)). In the following, each `gcc` command will only be run if its dependencies have changed:
 
 ```
 fabricate.py gcc -c program.c
@@ -92,7 +92,7 @@ Python says that _explicit is better than implicit_ for a reason, and with fabri
 
 ## Credits ##
 
-fabricate is inspired by [Bill McCloskey's memoize](http://www.eecs.berkeley.edu/~billm/memoize.html), but fabricate works under Windows as well by using file access times instead of strace if strace is not available on your file system. Read more about [how fabricate works.](HowItWorks.md)
+fabricate is inspired by [Bill McCloskey's memoize](http://www.eecs.berkeley.edu/~billm/memoize.html), but fabricate works under Windows as well by using file access times instead of strace if strace is not available on your file system. Read more about [how fabricate works.](HowItWorks)
 
 fabricate was originally developed by the B Hoyts at [Brush Technology](http://brush.co.nz/) for in-house use, and we then released into the wild. It now has a small but dedicated user base and is actively being maintained and improved by Simon Alford, with help from other fabricate users.
 
