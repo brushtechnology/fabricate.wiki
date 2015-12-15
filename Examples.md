@@ -15,7 +15,7 @@ run('gcc', '-o', 'program', 'program.o', 'util.o')
 
 ### Recommended ###
 
-This example (same as the one on the [project home page](http://code.google.com/p/fabricate/) is the "recommended" way to set up your fabricate build scripts. This way allows you to simply specify a list of sources, as in `sources = ['program', 'util']`. It also gives you an autoclean "target", which you execute via `build.py clean`.
+This example (same as the one on the [project home page](Home) is the "recommended" way to set up your fabricate build scripts. This way allows you to simply specify a list of sources, as in `sources = ['program', 'util']`. It also gives you an autoclean "target", which you execute via `build.py clean`.
 
 ```
 from fabricate import *
