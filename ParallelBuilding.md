@@ -185,7 +185,8 @@ def link():
     objects = [s+'.o' for s in library_sources]
     run('ar', 'T', 'lib/library.a', objects, group='arch', after='lib')
     objects = [s+'.o' for s in main_sources]
-    run('gcc', '-o', 'program', objects, 'lib/library.a', after=('main', 'arch'))
+    run('gcc', '-o', 'program', objects, 'lib/library.a', 
+        after=('main', 'arch'))
 
 main(parallel_ok=True, jobs=3)
 ```
