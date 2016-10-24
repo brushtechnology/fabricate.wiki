@@ -14,7 +14,7 @@
 
 ## Show me an example! ##
 
-```
+```python
 from fabricate import *
 
 sources = ['program', 'util']
@@ -48,7 +48,7 @@ This isn't the simplest build script you can make with fabricate (see [other exa
 ## Using fabricate options ##
 
 The best way to get started is to take one of the examples linked above and modify it to suit your project.  But you're bound to want to use some of the options built into fabricate.  To get a list of these:
-```
+```python
  from fabricate import *
 
  help(main)
