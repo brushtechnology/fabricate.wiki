@@ -106,7 +106,7 @@ Other commands will continue to be scheduled and run.
 
 Based on the following non-parallel script:
 
-```
+```python
 from fabricate import *
 
 library_sources = ['lib/source1', 'lib/source2']
@@ -135,7 +135,7 @@ The next script does all the compiles in parallel then does the links one after
 the other after all the compiles are finished (note the use of after() to do
 this).
 
-```
+```python
 from fabricate import *
 
 library_sources = ['lib/source1', 'lib/source2']
@@ -165,7 +165,7 @@ are relevant using 'group' and 'after' parameters (note the archive command
 could be part of the 'main' group so the link will wait on it, but its given
 its own group for example purposes)
 
-```
+```python
 from fabricate import *
 
 library_sources = ['lib/source1', 'lib/source2']
