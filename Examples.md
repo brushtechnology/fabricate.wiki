@@ -6,7 +6,7 @@ Most of these examples assume you've got a main program with source in `program.
 
 Below is the simplest, albeit least flexible, example of a build script for this program. It's not recommended because it's hard to maintain as you add source files and other options.
 
-```
+```python
 from fabricate import *
 run('gcc', '-c', 'program.c')
 run('gcc', '-c', 'util.c')
@@ -17,7 +17,7 @@ run('gcc', '-o', 'program', 'program.o', 'util.o')
 
 This example (same as the one on the [project home page](Home) is the "recommended" way to set up your fabricate build scripts. This way allows you to simply specify a list of sources, as in `sources = ['program', 'util']`. It also gives you an autoclean "target", which you execute via `build.py clean`.
 
-```
+```python
 from fabricate import *
 
 sources = ['program', 'util']
@@ -46,7 +46,7 @@ This one adds some features and gets a bit more complicated. It assumes `util.c`
 
 The `version()` function uses fabricate's `shell()` function to find the SVN revision, and writes that to a file called `version.h`. It also shows how to use fabricate's `setup()` function.
 
-```
+```python
 import os
 from fabricate import *
 
