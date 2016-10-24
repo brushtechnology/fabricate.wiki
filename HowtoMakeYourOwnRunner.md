@@ -6,7 +6,7 @@ For example, one way to find dependencies using gcc's -M options (instead of str
 
 **Note: this is just an example of creating your own `runner`, not our recommendation. In most cases you can use the default Runner just fine.**
 
-```
+```python
 import os
 import sys
 from fabricate import *
