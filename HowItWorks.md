@@ -11,7 +11,7 @@ It finds dependencies by one of two methods:
 
 ### Windows Issues ###
 
-**WARNING: Windows** use of Fabricate has **gotchas** until somebody implements something better than the atimes dependency calculator.  The gotchas and an strace-like solution are discussed [in this forum thread](http://code.google.com/p/fabricate/issues/detail?id=14).  If you are running **Windows Vista or higher**, you will probably need to issue the command "fsutil behavior set disablelastaccess 0" before fabricate and atimes will work. The [designers](http://brush.co.nz/contact) of fabricate are **willing to make a more robust Windows solution** if somebody wants to pay for development time. For now we are satisfied to use it with gotchas.
+**WARNING: Windows** use of Fabricate has **gotchas** until somebody implements something better than the atimes dependency calculator.  The gotchas and an strace-like solution are discussed [in this forum thread](https://github.com/SimonAlfie/fabricate/issues/14).  If you are running **Windows Vista or higher**, you will probably need to issue the command "fsutil behavior set disablelastaccess 0" before fabricate and atimes will work. The [designers](http://brush.co.nz/contact) of fabricate are **willing to make a more robust Windows solution** if somebody wants to pay for development time. For now we are satisfied to use it with gotchas.
 
 fabricate automatically picks between these two methods. In the unusual case that neither method is supported by your system, fabricate will fall back to always running the command. (Contact us if you're having problems with your setup.)
 
