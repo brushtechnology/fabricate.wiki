@@ -69,7 +69,7 @@ fabricate.py gcc -o program program.o util.o
 
 For a start, fabricate won't say "`*** missing separator`" if you use spaces instead of tabs. And you'll never need to enter dependencies manually, like this:
 
-```
+```make
 files.o : files.c defs.h buffer.h command.h
         cc -c files.c
 ```
@@ -78,7 +78,7 @@ Instead, you just tell fabricate to `run('cc', 'file.c')` and it'll figure out w
 
 And you can use Python's readable string functions instead of producing write-only make rules, like this one from the make docs:
 
-```
+```make
 %.d : %.c
         @set -e; rm -f $@; $(CC) -M $(CPPFLAGS) $< > $@.$$$$; \
         sed 's,\($*\)\.o[ :]*,\1.o $@ : ,g' < $@.$$$$ > $@; rm -f $@.$$$$
@@ -98,5 +98,5 @@ fabricate was originally developed by the B Hoyts at [Brush Technology](http://b
 
 ## License ##
 
-Like memoize, fabricate is released under a [New BSD license](http://code.google.com/p/fabricate/wiki/License). fabricate is
+Like memoize, fabricate is released under a [New BSD license](License). fabricate is
 Copyright (c) 2009 Brush Technology.

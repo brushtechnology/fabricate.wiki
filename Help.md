@@ -1,5 +1,5 @@
 As with any Python program, you can get help right from within Python:
-```
+```python
 # python
 >>> import fabricate
 >>> help(fabricate)
@@ -10,7 +10,7 @@ This will show some very detailed help, but you'll notice near the top a list of
 
 For example:
 
-```
+```python
 >>> help(fabricate.run)
 Help on function run in module fabricate:
 
@@ -20,7 +20,7 @@ run(*args)
 ```
 
 Alternatively, if you import fabricate the recommended way for build scripts, you can get help on specific functions like this:
-```
+```python
 # python
 >>> from fabricate import *
 >>> help(<function>)
